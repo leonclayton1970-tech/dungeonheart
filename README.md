@@ -71,6 +71,12 @@ built from this repository:
 `make test` runs the checks a machine can run. `make dist` copies the two files to
 `dist/`.
 
+## Getting it without building
+
+The [releases page](https://github.com/leonclayton1970-tech/dungeonheart/releases) has the
+game built from this repository, for 64-bit Linux PCs and for 32-bit ARM boards with a
+Cortex-A7 processor. Each download holds the two files below.
+
 ## Running it
 
 The game is a libretro core, so RetroArch gives it the screen, the sound and the sticks.
@@ -96,7 +102,8 @@ compile only the C there:
     rm build/dungeonheart_libretro.so
     make ARCH="-mcpu=cortex-a7 -mfpu=neon-vfpv4"
 
-The picture file from the PC is used as it is. On the cabinet the game holds 60 frames a
+The board needs GCC and GNU Make (`sudo apt install build-essential`). The picture file
+from the PC is used as it is. On the cabinet the game holds 60 frames a
 second and spends under 3 ms of each frame working out and drawing it.
 
 **What has been tried.** RetroArch on the cabinet (32-bit ARM Linux), and the headless
