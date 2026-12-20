@@ -1,0 +1,35 @@
+Set 11, 20 Dec 2026. Play test of the native build: walking left or right, the front leg goes from straight down to
+forward and back and never to the rear. The first walk sheet drew half a stride twice.
+
+=== PROMPT 51: Aldren walk sheet, corrected stride ===
+Save as: dh_aldren_walk.png
+
+The attached picture is a sprite sheet of Aldren, the hero of my game Dungeonheart: 1536 x 1024, flat pure magenta (#FF00FF) ground, a strict grid of 8 columns and 4 rows, every cell exactly 192 x 256 pixels. Redraw this sheet. Keep the same man, the same armour, red cloak, staff, round guard, colours, proportions, size in the cell, camera and pixel-art style. Keep the grid exactly. Only the legs and the walk change.
+
+What is wrong today: in columns 3 to 8 the same half stride is drawn twice. The leg nearest the viewer is always in front of him or straight under him and never swings behind him, so he seems to limp. I need one full stride in which both legs take their turn in front and behind.
+
+Layout rules, these matter most:
+- 8 columns, 4 rows, every cell exactly 192 x 256 pixels. One figure per cell, centred, feet on the same ground line in every cell, about 200 pixels tall. Nothing crosses a cell edge.
+- Rows, top to bottom, are the direction he walks and faces: row 1 toward the viewer (south), row 2 south-west, row 3 west (to the left, side view), row 4 north-west (seen from behind and to the side).
+- Columns 1 and 2: standing still, breathing, as in the attached sheet.
+- Columns 3 to 8: six frames of ONE full walking stride, in this order. "Near leg" is the leg nearest the viewer (his left leg in rows 2, 3 and 4). "Far leg" is the other one.
+  - Column 3, contact: near leg stretched FORWARD with the heel down, far leg stretched BACK with the toe pushing off. Legs wide apart like an upside-down V.
+  - Column 4, down: weight on the near leg, knee bent, foot under his body. Far leg bent, its foot lifted off the ground BEHIND him.
+  - Column 5, passing: near leg straight under his body. Far leg swinging forward past it with the knee raised.
+  - Column 6, contact on the other side: far leg stretched FORWARD with the heel down, near leg stretched BACK BEHIND his body with the toe pushing off. Legs wide apart. The near leg must be clearly behind him here.
+  - Column 7, down: weight on the far leg, foot under his body. Near leg bent, its foot lifted off the ground BEHIND him.
+  - Column 8, passing: far leg straight under his body. Near leg swinging forward past it with the knee raised.
+- Row 1 (toward the viewer) follows the same six steps with his right foot leading in column 3 and his left foot leading in column 6. The leading foot is drawn lower and a little larger, the trailing foot higher and partly hidden.
+- His body drops by about 4 pixels in the two "down" columns and rises in the two "passing" columns. The cloak sways a little. The staff stays upright in his right hand and the round guard on his left forearm in every cell.
+- Flat magenta everywhere else. No ground shadow, no glow, no labels, no numbers, no text, no watermark.
+
+Style: crisp pixel art, about 40 colours, no soft gradients, exactly as in the attached sheet.
+
+If a cell is empty, a figure is cut by a cell edge, the staff changes hands, or the near leg is not behind him in columns 6 and 7, redo the sheet with the same grid.
+
+--- What came back, 20 Dec 2026 ---
+Sent with the first sheet attached.
+ChatGPT drew three sheets on the one prompt and checked each itself. The first repeats the old fault, the second has
+column 6 right and column 7 wrong, the third has the full stride in rows 2 to 4 but a magenta cast over the whole
+man. The third is art/raw/dh_aldren_walk_v2_chatgpt.png; tools/walk_sheet.py puts its colours back and builds the
+sheet the game cuts. No second prompt was needed.

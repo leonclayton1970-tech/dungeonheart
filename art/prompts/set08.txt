@@ -1,0 +1,65 @@
+Dungeonheart art prompts, set 8: World 6, The Living Labyrinth (design p.10 to p.14). Written 18 Dec 2026.
+
+=== PROMPT 38: E16 Vein Crawler ===
+Save as: dh_e16_vein_crawler.png
+
+Sprite sheets for the sixth world of the game, The Living Labyrinth: a dungeon whose masonry has turned into living tissue, rib cages and veins. Palette of maroon, ivory bone and dark purple. Same style, grid and rules as the Forge Imp and Bone Runner sheets: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame scuttling run. Column 5: stopped and crouched, mandibles spread wide open (it is about to dash). Column 6: stretched out flat in a lunge. Column 7: flinching from a hit. Column 8: dead, on its back with legs curled.
+
+The creature: the Vein Crawler. A low, flat insect-like thing about 165 pixels long and 90 tall, six jointed legs, a dark red body with ivory ribs showing along its back, and bright pale mandibles.
+
+=== PROMPT 39: E18 Flesh Weeper ===
+Save as: dh_e18_flesh_weeper.png
+
+Same world, style, sheet size, magenta ground, 8 by 5 grid of 192 x 192 cells and row directions (south, south-west, west, north-west, north) as the Vein Crawler sheet. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame slow shuffling walk. Column 5: stopped, hunched, its sacs swollen. Column 6: sacs bursting, acid spilling at its feet. Column 7: flinching from a hit. Column 8: dead, a collapsed heap in a small green puddle.
+
+The creature: the Flesh Weeper. A slumped, sagging figure of raw maroon flesh about 160 pixels tall with no clear face, bulging green acid sacs on its back and shoulders that drip, and a ragged membrane trailing behind it.
+
+=== PROMPT 40: E20 Blood Hound ===
+Save as: dh_e20_blood_hound.png
+
+Same world, style, sheet size, magenta ground, 8 by 5 grid of 192 x 192 cells and row directions (south, south-west, west, north-west, north) as the Vein Crawler sheet. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame loping run. Column 5: crouched low on its haunches, head down, about to spring. Column 6: at full stretch in a leaping charge. Column 7: flinching from a hit. Column 8: dead, lying on its side.
+
+The creature: the Blood Hound. A lean four-legged hunting beast about 170 pixels long and 120 tall, skinless dark red muscle, an exposed ivory spine running along its back, a black muzzle with pale fangs, no eyes.
+
+=== PROMPT 41: World 6 pieces ===
+Save as: dh_w6_pieces.png
+
+Same world and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, standing on the same line across each row, nothing crossing a cell edge, no shadow, no text.
+
+- Row 1: the Vein Node, a monster generator: a pulsing organ about 170 pixels wide and 170 tall, a dark red heart-like sac held in a cradle of ivory ribs, thick veins running down into the floor. Cells 1 to 4: idle, pulsing. Cells 5 to 8: about to spawn, swelling and glowing brighter each frame, a slit opening in its side.
+- Row 2: the Vein Node destroyed, 6 frames in cells 1 to 6: punctured, bursting, collapsing, a deflated sac in broken ribs, withering, a dry husk. Cells 7 and 8 empty magenta.
+- Row 3: the Maw Sentinel, a mouth that grows out of the floor and does not move, seen from the front, about 170 pixels wide and 170 tall: a ring of ivory bone plates framing a round mouth. Cells 1 and 2: shut tight, bone plates closed like armour (two frames, breathing). Cells 3 and 4: opening. Cells 5 and 6: wide open, a black throat ringed with pale teeth (two frames). Cell 7: flinching from a hit, open. Cell 8: dead, cracked plates fallen apart.
+- Row 4: cells 1 to 6 a puddle of bright green acid on the floor seen from the game camera, about 140 pixels across: appearing small, spreading, full and bubbling, full and bubbling (second frame), shrinking, nearly gone. Cells 7 and 8: a single pale curved tooth about 55 pixels long flying point first, two frames spinning (an enemy shot).
+- Row 5: cells 1 to 6 a thick fleshy tendril bursting straight up out of the floor and whipping, about 90 pixels wide and up to 170 tall: breaking the surface, half risen, full height, lashing, pulling back, gone with a small hole. Cells 7 and 8 empty magenta.
+
+=== PROMPT 42: B06 Maw of Vhal-Kor ===
+Save as: dh_b06_maw_of_vhal_kor.png
+
+Same game and style. The sixth boss, one sheet, 1536 x 1024, flat pure magenta, a strict grid of 6 columns by 4 rows of 256 x 256 cells. One figure per cell, centred, resting on the same line in every cell, no wider than 250 pixels and about 200 tall, nothing crossing a cell edge, no shadow, no text. It is a face in a wall and always faces the viewer.
+
+- Row 1: cells 1 to 4 a four-frame idle, mouth shut, breathing, tendrils curling; cell 5 tendrils drawn back and raised, about to strike; cell 6 tendrils flung forward and down.
+- Row 2: cell 1 recoiling from a hit; cells 2 to 4 the mouth wide open, a glowing red throat exposed, three frames pulsing; cell 5 enraged, ribs cracked, eyes blazing; cell 6 enraged idle, first frame.
+- Row 3: cells 1 to 3 enraged idle, three more frames; cell 4 enraged and straining, the whole face clenched (it is squeezing the room); cell 5 enraged, mouth open, spitting a spray of teeth; cell 6 enraged with the mouth wide open and the throat exposed.
+- Row 4: cells 1 to 5 its death: shuddering, the eyes going dark, sagging, the ribs falling in, a slack dead mask. Cell 6 empty magenta.
+
+The boss: the Maw of Vhal-Kor. A wall-sized face formed from ivory ribs and raw maroon flesh: two deep-set glowing eyes, a huge mouth of long pale teeth, and four grasping tendrils growing from its cheeks and jaw.
+
+=== PROMPT 43: World 6 tile set, The Living Labyrinth ===
+Save as: dh_tiles_w6.png
+
+Now the tile sheet for the sixth world. Make it exactly like the tile sheets you made for the keep, the crypts, the fungal kingdom, the drowned temple and the infernal forge: the same 8 by 8 grid of square tiles filling the whole picture edge to edge with no gaps, the same camera for every tile, and the same job for every one of the 64 cells in the same position, except for the last four cells of row 8, described below. Only the world changes.
+
+The Living Labyrinth: masonry that has turned into a living body. Maroon flesh, ivory bone, dark purple shadow. The floor must stay calm and darker than the monsters so they stand out against it. So:
+- Row 1 floors: dark maroon flagstones with faint veins running through the joints (four plain variants, two with a thicker vein crossing, one with a patch of ivory bone showing through, one with a small pulsing nodule).
+- Rows 2 and 3 wall faces (upper halves in row 2, lower halves directly beneath in row 3): three plain variants of wall that is half old grey masonry and half ribbed flesh, one with a glowing amber cyst (the light source), one with hanging sinew, one with a column of stacked vertebrae, one cracked with red light leaking through (a secret wall), one with a round sphincter-like door of bone plates.
+- Row 4 wall tops seen from above: dark purple flesh edged with ivory rib, same eight shapes as before.
+- Row 5 doors and gates: a gate of interlocked ribs closed, the same raised, open dark opening, door with a brass keyhole plate, door bound by a glowing red seal, the same seal broken, steps leading down, a glowing red exit rune circle on the floor.
+- Row 6 floor hazards from above: an acid pit dormant (a dark puckered hole), the pit bubbling green, the pit erupting with a splash of green acid, a pressure plate, a bone grate, a floor tile with a carved pale blue rune, an ordinary floor tile with cracks, an ordinary floor tile with a faint stain.
+- Row 7 obstacles on a floor tile: a mound of bone, a rib arch stump, a cluster of egg sacs, a tangle of thick veins, a dried husk (soft, breakable), a brazier of red flame, an empty bone pedestal, a small shrine with a red glow.
+- Row 8: two tiles of ivory bone-plate floor (middle and edge), two of pale membrane paving, then cells 5 and 6 a floor tile that is about to become a wall: the same maroon flagstone but bulging upward, veins swollen and bright, two frames (rising a little, rising more) so it can flicker as a warning; then cells 7 and 8 two more plain dark maroon floor variants.

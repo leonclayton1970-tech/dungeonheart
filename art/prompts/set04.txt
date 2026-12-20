@@ -1,0 +1,56 @@
+Dungeonheart art prompts, set 4: World 2, The Hollow Crypts (design p.8 to p.13). Written 18 Dec 2026.
+
+=== PROMPT 15: E05 Wraith ===
+Save as: dh_e05_wraith.png
+
+Back to sprite sheets. Same game, style, grid and rules as the Bone Runner sheet: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, lowest point on the same line in every cell of a row, about 150 pixels tall, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame drifting cycle (it floats, ragged hem trailing, arms swaying). Column 5: it gathers itself, a hard white core lighting up in its chest (this is when it can be hurt). Column 6: lunging forward with both long clawed arms. Column 7: recoiling from a hit, core flickering. Column 8: tearing apart into wisps.
+
+The creature: the Wraith. A ragged teal spectre with no legs, a tattered hooded shroud, hollow eyes, very long thin arms with claw fingers. Draw it in solid opaque colours (dark teal shroud, pale cyan highlights); do not use real transparency. In columns 5 and 6 the white core in the chest must be clearly visible.
+
+=== PROMPT 16: E06 Ossuary Priest ===
+Save as: dh_e06_ossuary_priest.png
+
+Same game, style, grid and rules again: 1536 x 1024, flat pure magenta, 8 columns by 5 rows of 192 x 192 cells, rows facing south, south-west, west, north-west, north, one figure per cell, feet on the same line, about 150 pixels tall, no shadow, no text.
+
+Columns: 1 to 4 a slow four-frame walk leaning on the staff. Column 5: stops and raises the staff, beginning a chant. Column 6: chanting at full power, staff high, a bright green ritual ring glowing on the ground around his feet (keep the ring inside the cell). Column 7: flinching from a hit. Column 8: collapsing into an empty heap of robes and bones.
+
+The creature: the Ossuary Priest. A gaunt skeleton in heavy purple funerary robes with a tall bone mitre, a necklace of small skulls, carrying a long staff made of a spine topped with a ribcage lantern that glows sickly green.
+
+=== PROMPT 17: World 2 pieces ===
+Save as: dh_w2_pieces.png
+
+Same game and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, standing on the same line across each row, nothing crossing a cell edge, no shadow, no text.
+
+- Row 1: the Spirit Gate, a monster nest: a freestanding stone arch about 170 pixels wide and 170 tall with a swirling teal ghost portal inside it. Cells 1 to 4: idle, the portal swirling slowly. Cells 5 to 8: about to spawn, the portal flaring brighter each frame with ghostly hands reaching out.
+- Row 2: the Spirit Gate destroyed, 6 frames in cells 1 to 6: cracking, portal collapsing, arch falling, rubble with fading teal wisps, smaller rubble, flat rubble. Cells 7 and 8: a small pile of bones on the floor (a corpse marker, about 90 pixels wide), plain and then glowing green as it is being raised.
+- Row 3: a floating horned skull with glowing violet eye sockets, about 110 pixels: cells 1 to 4 a four-frame slow spin, cells 5 and 6 eyes and jaw glowing bright violet (about to fire), cells 7 and 8 shattering.
+- Row 4: a wall of bone spikes bursting from the floor, seen from the game camera, about 150 pixels wide and 150 tall: cells 1 to 3 rising (tips, half, full), cell 4 full height, cells 5 and 6 crumbling. Cell 7: a violet bone bolt flying right. Cell 8: the same bolt flying down.
+- Row 5: a stone sarcophagus seen from the game camera, closed (cell 1), lid ajar with teal light (cell 2), a tall tomb slab with a carved skull (cell 3), a broken tomb (cell 4), an iron candelabra with three lit candles (cell 5), a stone urn (cell 6), cells 7 and 8 empty magenta.
+
+=== PROMPT 18: B02 Ossuary King ===
+Save as: dh_b02_ossuary_king.png
+
+Same game and style. The second boss, one sheet, 1536 x 1024, flat pure magenta, a strict grid of 6 columns by 4 rows of 256 x 256 cells. One figure per cell, centred, lowest point on the same line in every cell, about 230 pixels tall, nothing crossing a cell edge, no shadow, no text. He always faces the viewer.
+
+- Row 1: cells 1 to 4 a four-frame hover cycle (he floats above his throne of bones, robes and loose bones drifting); cell 5 one arm thrust out, commanding; cell 6 both arms raised high, summoning.
+- Row 2: cell 1 recoiling from a hit; cell 2 hunched, crown cracked, eyes blazing (he is enraged); cells 3 to 6 the same four-frame hover cycle as row 1 but enraged: crown cracked, robes torn, violet fire in the ribcage.
+- Row 3: enraged: cell 1 one arm thrust out; cell 2 both arms raised; cell 3 slamming both fists down; cells 4 to 6 three frames of him coming apart: bones loosening, crown falling, collapsing.
+- Row 4: cells 1 to 3 the last of his death: a heap of bones and purple cloth settling, the crown on top, violet light going out. Cells 4 to 6 empty magenta.
+
+The boss: the Ossuary King. A huge crowned skeleton in a long royal purple robe trimmed with tarnished gold, hovering above a throne built of bones and skulls (the throne is part of the figure, under him). Tall spiked iron crown, violet fire in the eye sockets, long finger bones.
+
+=== PROMPT 19: World 2 tile set, The Hollow Crypts ===
+Save as: dh_tiles_w2.png
+
+Now the tile sheet for the second world. Make it exactly like the stonework tile sheet you made for the keep (Dungeonheart_Guardroom_Tile_Atlas): the same 8 by 8 grid of square tiles filling the whole picture edge to edge with no gaps, the same camera for every tile, and the same job for every one of the 64 cells in the same position. Only the world changes.
+
+The Hollow Crypts: pale grey bone-coloured stone, indigo shadows, cold teal light. So:
+- Row 1 floors: worn pale crypt flagstones (four plain, two cracked, one with scattered small bones, one with a dark stain).
+- Rows 2 and 3 wall faces (upper halves in row 2, lower halves directly beneath in row 3): three plain variants of stacked pale stone with burial niches, one with a teal ghost-flame sconce, one with a tattered indigo funeral drape, one with a carved pillar, one cracked and crumbling (a secret wall), one with an arched iron-bound crypt door.
+- Row 4 wall tops seen from above: dark indigo capstones, same eight shapes as before.
+- Row 5 doors and gates: bone portcullis closed, raised, open dark doorway, door with a silver keyhole plate, door bound by a glowing teal seal, the same seal broken, stairs leading down, a glowing teal exit rune circle on the floor.
+- Row 6 floor hazards from above: a carved spectral rune dormant (dull grey grooves), the rune beginning to glow teal, the rune blazing bright teal-white, a pressure plate, a round drain grate, a floor tile with a carved teal rune, one with a violet rune, a cracked floor tile with a faint glow beneath.
+- Row 7 obstacles on a floor tile: stone sarcophagus end, burial urn, broken pillar stump, heap of bones, candelabra with lit candles, brazier with teal fire, empty stone pedestal, small shrine with a teal glow.
+- Row 8 more floors: two tiles of worn indigo funeral carpet with silver trim (middle and edge), two of dark slate slabs, two mossy pale flagstones, two flagstones with scattered bones and a skull.

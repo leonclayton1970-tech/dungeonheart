@@ -1,0 +1,57 @@
+DUNGEONHEART art prompts, set 1 (LLD v0.1 p.7, p.17, p.18)
+Each prompt is one ChatGPT message. Save each result under the name given.
+
+=== PROMPT 1: gameplay mock-up (sets scale and palette; never a runtime asset, p.17) ===
+Save as: dh_mockup_world1.png
+
+Make one picture, 1536 x 1152 (4:3), in crisp late-era 2D arcade pixel art. It is a mock-up of one screen of an original top-down fantasy arcade game, used only to fix the scale and colours for the artwork that follows.
+
+Layout rules, these matter most:
+- Top-down three-quarter view: we look down on the floor and see the front face of the walls at the top of rooms. No isometric diamond grid.
+- The view is 20 tiles wide and 13 tiles high, on a strict square grid. Every wall, door and floor slab sits on that grid.
+- A plain dark strip across the top, two tiles high, left empty for a status bar.
+- Light comes from the upper left.
+- No text, no numbers, no logo, no watermark, no border.
+
+The scene: a ruined castle guardroom. Slate-grey flagstone floor with a few cracked slabs, thick stone walls with gold torchlight pooling beside wall torches, two torn crimson banners, one closed wooden door in the top wall, one open archway on the right, a small pile of bones in a corner.
+
+The hero stands a little left of centre, about one and three quarter tiles tall: a broad-shouldered veteran battle mage seen from above and in front. Battered bronze-trimmed plate armour over a dark red split cloak, leather boots, a pale ivory half-mask over the lower face, short dark hair streaked with grey, no helmet. Right hand holds a short staff with a forked brass head. Left forearm carries a battered round guard. A palm-sized amber crystal inside a broken bronze ring floats just in front of him, glowing.
+
+Four enemies, each about one and a half tiles tall, spread out and not touching him: three ivory skeletons in rusty red loincloths with arms raised, and one hooded skeletal archer with a long bow.
+
+Style: handcrafted pixel clusters, deep stone shadows, strong readable silhouettes, saturated warm torchlight against cool slate. Realistic proportions, not cartoon. Nothing glossy or 3D-rendered.
+
+
+=== PROMPT 2: Aldren reference turnaround (p.7, p.17) ===
+Save as: dh_aldren_turnaround.png
+
+Same game, same hero as the mock-up you just made. Make one reference sheet, 1536 x 1024, on a flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- Four full-body views of the same man in one row, evenly spaced, same height, feet on the same line: front, three-quarter front, side (facing left), back.
+- Each view is seen from the game's camera: above and in front, top-down three-quarter.
+- Whole figure in every view: feet, the full cloak and the whole staff must be inside the picture.
+- To the right of the four views, the floating crystal on its own, twice: once at rest inside its broken bronze ring, once with the ring opened out.
+- Flat magenta everywhere else. No shadow on the ground, no glow spilling on the magenta, no labels, no text, no watermark.
+
+The man: Aldren, a veteran battle mage, broad-shouldered, weathered, tired and resolute. Battered bronze-trimmed plate over a dark red split cloak, leather boots, pale ivory half-mask over the lower face, short dark hair streaked grey, no helmet. Short staff with a forked brass head ALWAYS in his right hand. Battered round guard ALWAYS on his left forearm. Warm amber and red palette with pale outline accents so he reads against dark floors.
+
+Style: crisp pixel art, same colours and proportions as the mock-up, about 40 colours, no soft gradients, no blurred edges.
+
+
+=== PROMPT 3: Aldren walk sheet, eight directions (p.7, p.18) ===
+Save as: dh_aldren_walk.png
+
+Same hero, same colours and proportions as the turnaround you just made. Make one sprite sheet, 1536 x 1024, flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 4 rows. Every cell is exactly 192 x 256 pixels. One figure per cell, centred, feet on the same line in every cell, about 200 pixels tall. Nothing crosses a cell edge.
+- Rows, top to bottom, are the direction he walks and faces: row 1 toward the viewer (south), row 2 south-west, row 3 west (to the left), row 4 north-west.
+- Columns: columns 1 and 2 are him standing still, breathing (two slightly different frames). Columns 3 to 8 are six frames of one brisk walk cycle in order: right foot contact, down, passing, left foot contact, down, passing.
+- Game camera in every cell: above and in front, top-down three-quarter.
+- The staff stays in his right hand and the round guard on his left forearm in every cell. The cloak trails behind the way he moves.
+- Flat magenta everywhere else. No ground shadow, no glow, no labels, no numbers, no text, no watermark.
+
+Style: crisp pixel art, about 40 colours, no soft gradients.
+
+If a cell is empty, a figure is cut by a cell edge, or the staff changes hands, redo the sheet with the same grid.

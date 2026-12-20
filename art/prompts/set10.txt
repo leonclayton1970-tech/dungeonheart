@@ -1,0 +1,52 @@
+DUNGEONHEART art prompts, set 10: obstacles as cut-outs, so they stand out from the floor (play test, 19 Dec 2026)
+Each prompt is one ChatGPT message. Save each result under the name given.
+
+=== PROMPT 49: obstacles, worlds 1 to 4 ===
+Save as: dh_obstacles_a.png
+
+This is for Dungeonheart, the original top-down fantasy arcade game in this project (crisp late-era 2D arcade pixel art, top-down three-quarter view, light from the upper left). In play the things the hero cannot walk through are too hard to tell from the floor, because they share its colours. I need them again as separate cut-out objects that are lighter and more colourful than the floor, each with a strong silhouette.
+
+Make one sprite sheet, 1536 x 1024, on a flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 4 rows. Every cell is exactly 192 x 256 pixels. One object per cell, centred left to right, standing on the same baseline in every cell (about 40 pixels above the bottom of the cell). Each object is about 150 pixels wide and between 130 and 170 pixels tall. Nothing crosses a cell edge and nothing touches its neighbour.
+- Every object is seen from the game camera: from above and in front, so we see its top and its front face.
+- Each object is ONLY the object. No floor tile under it, no ground, no ground shadow, no glow spilling on the magenta, no labels, no numbers, no text, no watermark.
+- Each object has a clean dark outline, about 4 pixels thick, all the way round, and inside that it is bright: clear highlights on the upper left, mid tones, a little shadow on the lower right. Never darker overall than a mid grey. Each one must be recognisable as a small solid silhouette at a glance.
+
+Row 1, a ruined castle keep with a dark slate-grey floor. Objects in warm wood, pale limestone and bright iron so they stand out from slate: a wooden barrel with iron hoops; a wooden crate; a broken pale limestone pillar stump; a heap of pale rubble blocks; a weapon rack with spears and a red shield; an iron brazier with a tall orange fire; an empty pale stone pedestal; a stone shrine pedestal with a bright amber glowing top.
+
+Row 2, a crypt with a pale blue-grey floor. Objects in dark carved stone, bronze and teal light so they stand out from pale stone: the end of a dark stone sarcophagus with a carved lid; a dark bronze burial urn; a broken dark stone pillar stump; a heap of ivory bones and skulls with strong dark shading; a black iron candelabra with lit candles; a brazier with teal fire; an empty dark stone pedestal; a small dark stone shrine with a bright teal glow.
+
+Row 3, an underground fungal grove with a dark olive-brown earth floor. Objects in pale stone, violet and glowing amber so they stand out from dark earth: a pale grey boulder with a little moss; a cluster of tall bright violet mushrooms; a pale rotten tree stump; a tangle of thick pale roots; a giant pale cream puffball mushroom, round and soft; a brazier of amber spore-light; an empty pale stone pedestal; a small pale stone shrine with an amber glow.
+
+Row 4, a drowned sandstone temple with a sandy yellow floor. Objects in deep blue, white marble and coral red so they stand out from sand: a fallen block of dark blue-veined marble; a broken white marble column stump; a giant clam shell, white outside and pink inside; a cluster of bright red coral; a tall deep-blue glazed urn; a bronze brazier of turquoise flame; an empty white marble pedestal; a small white marble shrine with a turquoise glow.
+
+Style: crisp handcrafted pixel art, about 40 colours, no soft gradients, no blurred edges, nothing glossy or 3D-rendered. Realistic proportions, not cartoon.
+
+If a cell is empty, an object is cut by a cell edge, or any floor or shadow is drawn under an object, redo the sheet with the same grid.
+
+
+=== PROMPT 50: obstacles, worlds 5 to 7 ===
+Save as: dh_obstacles_b.png
+
+The same job again for the other three worlds of Dungeonheart, in exactly the same style, camera, grid and outline as the obstacle sheet you just made.
+
+Make one sprite sheet, 1536 x 1024, on a flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 4 rows. Every cell is exactly 192 x 256 pixels. One object per cell, centred left to right, standing on the same baseline in every cell (about 40 pixels above the bottom of the cell). Each object is about 150 pixels wide and between 130 and 170 pixels tall. Nothing crosses a cell edge and nothing touches its neighbour.
+- Every object is seen from the game camera: from above and in front, so we see its top and its front face.
+- Each object is ONLY the object. No floor tile under it, no ground, no ground shadow, no glow spilling on the magenta, no labels, no numbers, no text, no watermark.
+- Each object has a clean dark outline, about 4 pixels thick, all the way round, and inside that it is bright: clear highlights on the upper left, mid tones, a little shadow on the lower right. Never darker overall than a mid grey.
+- Row 4 is left empty: plain magenta.
+
+Row 1, an infernal forge with a dark brown rock floor. Objects in bright steel, brass and orange fire so they stand out from dark rock: a steel anvil with bright highlights; a stack of bright iron ingots; a brass quenching trough full of pale blue water; a broken forge bellows in tan leather and brass; a pale wooden crate heaped with black coal; a brazier of orange flame; an empty pale stone pedestal; a small brass shrine with an orange glow.
+
+Row 2, a living labyrinth of flesh with a dark maroon floor. Objects in ivory bone and pale flesh tones so they stand out from dark maroon: a mound of ivory bones; the stump of an ivory rib arch; a cluster of pale pink egg sacs; a tangle of thick bright red veins with pale highlights; a dried pale husk, papery and cracked; a bone brazier of red flame; an empty ivory bone pedestal; a small ivory bone shrine with a red glow.
+
+Row 3, the black stone heart of the dungeon with a near-black floor. Objects in polished brass, gold, white and crimson so they stand out from black: a broken pillar stump of pale grey stone with a brass band; a heap of bright brass chain; a cluster of bright crimson crystals; a fallen polished brass statue head; a cracked white and gold urn; a brass brazier of crimson flame; an empty pale stone pedestal with brass trim; a low gold and white altar with a soft warm glow that looks safe and kind.
+
+Style: crisp handcrafted pixel art, about 40 colours, no soft gradients, no blurred edges, nothing glossy or 3D-rendered. Realistic proportions, not cartoon.
+
+If a cell in rows 1 to 3 is empty, an object is cut by a cell edge, or any floor or shadow is drawn under an object, redo the sheet with the same grid.

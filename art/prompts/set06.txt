@@ -1,0 +1,67 @@
+Dungeonheart art prompts, set 6: World 4, The Drowned Temple (design p.9 to p.13). Written 18 Dec 2026.
+
+=== PROMPT 26: E10 Drowned Knight ===
+Save as: dh_e10_drowned_knight.png
+
+Sprite sheets for the fourth world of the game, The Drowned Temple: a sunken temple of weathered sandstone, turquoise water and navy shadow. Same style, grid and rules as the Bone Runner and Sporeling sheets: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame heavy walk, trident held upright. Column 5: stopped, trident drawn back behind the shoulder, about to thrust. Column 6: full thrust, trident straight out in the facing direction (keep the tips inside the cell). Column 7: flinching from a hit. Column 8: dead, a heap of barnacled armour and a fallen trident in a small puddle.
+
+The creature: the Drowned Knight. A dead knight about 150 pixels tall in rusted plate armour crusted with barnacles and hung with dark green weed, a closed helm with a faint teal light in the eye slit, a long teal bronze trident.
+
+=== PROMPT 27: E11 Siren ===
+Save as: dh_e11_siren.png
+
+Same world, style, sheet size, magenta ground, 8 by 5 grid of 192 x 192 cells and row directions (south, south-west, west, north-west, north) as the Drowned Knight sheet. One figure per cell, lowest point on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame gliding drift, fins trailing. Column 5: stopped, head back, throat starting to glow. Column 6: singing, mouth open, throat bright, arms spread. Column 7: flinching from a hit. Column 8: dead, dissolving into a small splash of pale water and a few scales.
+
+The creature: the Siren. A pale aquatic spirit about 150 pixels tall: a slender sea-green and pearl figure with long trailing fins instead of legs and sleeves, floating just above the floor, dark eyes, a luminous turquoise throat.
+
+=== PROMPT 28: E12 Abyssal Eel and water effects ===
+Save as: dh_e12_abyssal_eel.png
+
+Same world and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, nothing crossing a cell edge, no shadow, no text. Everything here is seen from the game camera, swimming at the surface of shallow water, so show only what is above the water with a little white foam where it breaks the surface.
+
+- Row 1: the Abyssal Eel swimming to the right (east): a long cobalt blue eel about 170 pixels long and 70 tall with an electric white spine and small white eyes. Cells 1 to 4 a four-frame swim (body wave moving along it). Cells 5 and 6: the same eel crackling with white electric sparks along its spine (about to strike). Cell 7: flinching from a hit. Cell 8: dead, belly up, fading.
+- Row 2: the same eight frames, but the eel swimming down (south, towards the viewer), about 70 wide and 170 tall.
+- Row 3: the same eight frames, but the eel swimming up (north, away from the viewer), about 70 wide and 170 tall.
+- Row 4: water effects from above. Cells 1 to 4: a ring of ripples on water about 150 pixels across, four frames spreading outwards (a warning that something is about to surface). Cells 5 to 8: a splash, four frames, water thrown up and falling back.
+- Row 5: cells 1 to 4 a glowing turquoise bolt of water about 60 pixels across, four frames spinning (an enemy shot). Cells 5 to 8: the same bolt bursting into droplets, four frames.
+
+=== PROMPT 29: World 4 pieces ===
+Save as: dh_w4_pieces.png
+
+Same world and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, standing on the same line across each row, nothing crossing a cell edge, no shadow, no text.
+
+- Row 1: the Tide Idol, a monster generator: a squat blue stone idol about 170 pixels wide and 170 tall, a carved sea-god face with a wide open mouth, barnacles and weed on its shoulders, water trickling from the mouth. Cells 1 to 4: idle, the trickle moving. Cells 5 to 8: about to spawn, eyes lighting turquoise and water gushing more each frame.
+- Row 2: the Tide Idol destroyed, 6 frames in cells 1 to 6: cracking, splitting, bursting in a spout of water, toppled halves, rubble in a puddle, wet rubble. Cells 7 and 8 empty magenta.
+- Row 3: a round stone floor switch about 150 pixels across seen from the game camera, carved with a wave sign: cell 1 raised and dull, cell 2 raised and glowing turquoise, cell 3 pressed down and glowing, cell 4 pressed down and dark. Cells 5 to 8: a whirlpool on the floor about 150 pixels across, four frames turning (water draining away).
+- Row 4: cells 1 to 4 a long low wave of foam about 180 pixels wide and 60 tall rushing to the right, four frames (something huge passing just under the surface). Cells 5 to 8 empty magenta.
+- Row 5: a broken sandstone column on a floor (cell 1), a giant clam shell obstacle (cell 2), a sandstone urn (cell 3), the same urn broken (cell 4), a coral cluster (cell 5), cells 6 to 8 empty magenta.
+
+=== PROMPT 30: B04 Drowned Leviathan ===
+Save as: dh_b04_drowned_leviathan.png
+
+Same game and style. The fourth boss, one sheet, 1536 x 1024, flat pure magenta, a strict grid of 6 columns by 4 rows of 256 x 256 cells. One figure per cell, centred, lowest point on the same line in every cell, no wider than 240 pixels and no taller than 240, nothing crossing a cell edge, no shadow, no text. It rises out of a pool and always faces the viewer, so every frame shows only the head and neck above the water, with a ring of white foam at the bottom where the neck leaves the water.
+
+- Row 1: cells 1 to 3 rising out of the water (crest only, half the head, head and a little neck); cells 4 to 6 fully surfaced, a three-frame idle sway, jaw closed.
+- Row 2: cell 1 head drawn back, jaw opening, throat glowing; cell 2 jaw wide open, spitting; cell 3 recoiling from a hit; cells 4 to 6 sinking back under (neck, half the head, crest and foam only).
+- Row 3: the same beast enraged, scales cracked and glowing pale along the cracks: cells 1 to 3 surfaced idle sway; cell 4 head drawn back; cell 5 jaw wide open, spitting; cell 6 recoiling from a hit.
+- Row 4: cells 1 to 5 its death: thrashing, jaw slack, sinking sideways, only the crest above the foam, a patch of foam and scales. Cell 6 empty magenta.
+
+The boss: the Drowned Leviathan. A serpentine sea beast: a huge wedge-shaped head with a pale luminous lower jaw full of needle teeth, barnacled navy and teal scales, a spined crest along the skull and neck, small cold white eyes.
+
+=== PROMPT 31: World 4 tile set, The Drowned Temple ===
+Save as: dh_tiles_w4.png
+
+Now the tile sheet for the fourth world. Make it exactly like the tile sheets you made for the keep, the crypts and the fungal kingdom: the same 8 by 8 grid of square tiles filling the whole picture edge to edge with no gaps, the same camera for every tile, and the same job for every one of the 64 cells in the same position, except for the last four cells of row 8, which are water this time. Only the world changes.
+
+The Drowned Temple: a sunken temple. Weathered sandstone, turquoise water, navy shadow. So:
+- Row 1 floors: wet sandstone flags (four plain variants, two with a thin film of water and a reflection, one with a small starfish in a corner, one with a patch of green weed).
+- Rows 2 and 3 wall faces (upper halves in row 2, lower halves directly beneath in row 3): three plain variants of sandstone block wall with a dark tide line, one with a glowing turquoise lantern shell (the light source), one with a hanging curtain of weed, one with a carved fish relief column, one cracked with water seeping through (a secret wall), one with a round bronze door green with age.
+- Row 4 wall tops seen from above: dark navy stone with barnacles, same eight shapes as before.
+- Row 5 doors and gates: bronze portcullis closed, the same raised, open dark opening, door with a brass keyhole plate crusted with barnacles, door bound by a glowing turquoise seal, the same seal broken, steps leading down, a glowing turquoise exit rune circle on the floor.
+- Row 6 floor hazards from above: a drain grate dormant, the grate starting to steam and bubble, the grate spouting scalding white water, a pressure plate, a bronze grate, a floor tile with a carved blue rune, one with a violet rune, a cracked floor tile with a faint glow beneath.
+- Row 7 obstacles on a floor tile: a fallen sandstone block, a broken column stump, a giant clam shell, a coral cluster, a sandstone urn (soft, breakable), a brazier of turquoise flame, an empty stone pedestal, a small shrine with a turquoise glow.
+- Row 8: two tiles of blue mosaic floor (middle and edge), two of pale shell paving, then cells 5 and 6 shallow water over sandstone seen from above, clear turquoise with the flags visible beneath and light ripples (two frames of the same tile so it can animate, and it must tile seamlessly in every direction), then cells 7 and 8 deep water, dark navy, nothing visible beneath, slow swell (two frames, seamless in every direction).

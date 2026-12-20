@@ -1,0 +1,56 @@
+Dungeonheart art prompts, set 9: World 7, The Dungeonheart (design p.10 to p.14). Written 18 Dec 2026.
+
+=== PROMPT 44: E19 Heart Seraph ===
+Save as: dh_e19_heart_seraph.png
+
+Sprite sheets for the seventh and last world of the game, The Dungeonheart: the chamber at the bottom of the dungeon where a vast living heart hangs, bound by a broken golden seal. Palette of crimson, black and brass gold, with pale blue seal light. Same style, grid and rules as the Vein Crawler and Forge Imp sheets: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame hover, wings beating slowly. Column 5: wings folded in tight around the body, the core glowing (it is about to fire in all directions). Column 6: wings flung wide open, the core flaring. Column 7: flinching from a hit. Column 8: dead, a crumpled heap of wings on the floor.
+
+The creature: the Heart Seraph. A floating guardian about 170 pixels tall with no legs: a bright crimson heart-shaped core held inside a brass cage, six narrow blade-like wings of dark red, and a broken gold halo above it. No human face.
+
+=== PROMPT 45: E21 Sealbreaker ===
+Save as: dh_e21_sealbreaker.png
+
+Same world, style, sheet size, magenta ground, 8 by 5 grid of 192 x 192 cells and row directions (south, south-west, west, north-west, north) as the Heart Seraph sheet. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame heavy, slow walk behind its shield. Column 5: the great blade raised high over its shoulder, body twisted, its back and side plainly unguarded (it is about to swing). Column 6: the blade swept right round in front of it at the end of the swing, shield arm thrown wide, chest open. Column 7: flinching from a hit. Column 8: dead, fallen on its shield.
+
+The creature: the Sealbreaker. A huge armoured brute about 175 pixels tall and nearly as wide, in black iron plate trimmed with brass, carrying a tall slab shield in front of it that covers it from the front, and a broad cleaver in the other hand. Cracks in the armour glow crimson. Pieces of a shattered golden seal are hammered into the shield. Its back is bare, dark red flesh with no armour, which should show clearly in the rows that face away.
+
+=== PROMPT 46: World 7 pieces ===
+Save as: dh_w7_pieces.png
+
+Same world and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, standing on the same line across each row, nothing crossing a cell edge, no shadow, no text.
+
+- Row 1: the Heart Altar, a monster generator: a black stone altar about 170 pixels wide and 170 tall with brass fittings, a small beating heart chained on top of it, thin arteries running down into the floor. Cells 1 to 4: idle, the heart beating. Cells 5 to 8: about to spawn, the heart swelling and glowing brighter each frame, crimson light pouring from the altar.
+- Row 2: the Heart Altar destroyed, 6 frames in cells 1 to 6: cracked, the heart bursting, the altar splitting, falling in two halves, smoking rubble, cold rubble. Cells 7 and 8: a bolt of crimson light about 60 pixels across, a bright pale core with a red edge, two frames pulsing (an enemy shot, round so it can fly in any direction).
+- Row 3: an artery, a thick crimson vessel about 100 pixels wide and 170 tall rising out of the floor like a pillar, with a golden band round it. Cells 1 to 4: pulsing, four frames. Cell 5: cut, bursting. Cell 6: a limp severed stump. Cells 7 and 8 empty magenta.
+- Row 4: cells 1 to 6 a burst of pale blue-white shock light jumping straight up from the floor, about 100 pixels wide and up to 170 tall: a spark at floor level, rising, full height and branching, full height (second frame), fading, gone with a faint scorch. Cells 7 and 8 empty magenta.
+- Row 5: leave empty magenta.
+
+=== PROMPT 47: B07 Vhal-Kor, the Dungeonheart ===
+Save as: dh_b07_vhal_kor.png
+
+Same game and style. The last boss, one sheet, 1536 x 1024, flat pure magenta, a strict grid of 6 columns by 4 rows of 256 x 256 cells. One figure per cell, centred, resting on the same line in every cell, no wider than 250 pixels and about 215 tall, nothing crossing a cell edge, no shadow, no text. It hangs in place and always faces the viewer. It is a heart, never a person: no arms, legs, head or humanoid outline.
+
+- Row 1: cells 1 to 4 a four-frame idle, the central lid shut, the whole heart beating (swelling and tightening); cell 5 clenched tight and dark, about to strike; cell 6 swollen to its fullest and flaring with light.
+- Row 2: cell 1 recoiling from a hit; cells 2 to 4 the central lid open and a great golden eye exposed, three frames, the eye pulsing; cell 5 enraged, the seal fragments scattering, cracks of light across it; cell 6 enraged idle, first frame, the eye staying open.
+- Row 3: cells 1 to 3 enraged idle, three more frames, eye open, beating fast; cell 4 enraged and clenched, about to send out a shock; cell 5 enraged and flaring, the shock released; cell 6 enraged, eye stretched wide and staring.
+- Row 4: cells 1 to 5 its death: shuddering, the eye going dark, the heart stilled and grey, cracking apart, a dark husk held by the golden seal made whole again. Cell 6 empty magenta.
+
+The boss: Vhal-Kor, the Dungeonheart. An enormous suspended heart of dark crimson muscle, with a central lid that opens on a single golden eye, stumps of branching arteries at its sides and top, and fragments of a luminous golden seal floating in a broken ring around its body.
+
+=== PROMPT 48: World 7 tile set, The Dungeonheart ===
+Save as: dh_tiles_w7.png
+
+Now the tile sheet for the seventh and last world. Make it exactly like the tile sheets you made for the keep, the crypts, the fungal kingdom, the drowned temple, the infernal forge and the living labyrinth: the same 8 by 8 grid of square tiles filling the whole picture edge to edge with no gaps, the same camera for every tile, and the same job for every one of the 64 cells in the same position, except for the last four cells of row 8, described below. Only the world changes.
+
+The Dungeonheart: the sealed chamber at the bottom of everything. Black stone, crimson light, brass and gold inlay, pale blue seal runes. The floor must stay calm and darker than the monsters so they stand out against it. So:
+- Row 1 floors: black stone slabs with thin brass inlay lines (four plain variants, two with a faint crimson vein in the joints, one with a fragment of a golden seal circle set in it, one with a small crack glowing red).
+- Rows 2 and 3 wall faces (upper halves in row 2, lower halves directly beneath in row 3): three plain variants of black stone wall with brass bands, one with a crimson crystal lamp (the light source), one with hanging chains, one with a thick artery running up it, one cracked with red light leaking through (a secret wall), one with a tall brass-bound door.
+- Row 4 wall tops seen from above: black stone edged with brass, same eight shapes as before.
+- Row 5 doors and gates: a gate of brass bars closed, the same raised, open dark opening, door with a brass keyhole plate, door bound by a glowing golden seal, the same seal broken, steps leading down, a glowing golden exit rune circle on the floor.
+- Row 6 floor hazards from above: a shock line dormant (a brass strip set across the floor tile, dark), the strip glowing pale blue as a warning, the strip crackling with bright blue-white lightning, a pressure plate, a brass grate, a floor tile with a carved pale blue rune, an ordinary floor tile with cracks, an ordinary floor tile with a faint stain.
+- Row 7 obstacles on a floor tile: a broken black pillar stump, a heap of chain, a cluster of crimson crystals, a fallen brass statue head, a cracked urn (soft, breakable), a brazier of crimson flame, an empty stone pedestal, a small restorative shrine: a low gold and white altar with a soft warm glow that looks safe and kind.
+- Row 8: two tiles of polished brass plate floor (middle and edge), two of dark red carpet, then cells 5 and 6 a floor tile marked for danger: the same black slab with a bright crimson warning glyph, two frames (dim, bright) so it can flicker; then cells 7 and 8 two more plain black stone floor variants.

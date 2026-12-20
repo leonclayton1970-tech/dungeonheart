@@ -1,0 +1,74 @@
+DUNGEONHEART art prompts, set 2: rest of the hero, World 1 creatures (LLD p.7, p.8, p.10, p.13)
+
+=== PROMPT 4: Aldren north walk, casting, hurt, fall, and Ash ===
+Save as: dh_aldren_actions.png
+
+Same hero, same colours, size and proportions as the walk sheet you just made. Make one more sprite sheet, 1536 x 1024, flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 4 rows. Every cell is exactly 192 x 256 pixels. One figure per cell, centred, feet on the same line in every cell, about 200 pixels tall. Nothing crosses a cell edge.
+- Row 1: he walks straight away from the viewer (north), seen from behind. Columns 1 and 2 standing still, columns 3 to 8 six frames of the same brisk walk cycle as before.
+- Row 2: he casts with the staff thrust forward and its forked head blazing amber. Column 1 facing the viewer (south), column 2 south-west, column 3 west (left), column 4 north-west, column 5 north (seen from behind). Columns 6, 7 and 8: he recoils from a blow, facing south, west and north.
+- Row 3: eight frames of him falling in defeat, in order: struck, staggering, dropping to one knee, staff slipping, falling forward, on the ground, cloak settling, still. No blood.
+- Row 4: the floating amber crystal in its broken bronze ring on its own, eight frames of the ring turning one full slow rotation around the crystal. The crystal is small: about 100 pixels across, centred in its cell.
+- Staff in his right hand and round guard on his left forearm in every cell.
+- Flat magenta everywhere else. No ground shadow, no glow on the magenta, no labels, no numbers, no text, no watermark.
+
+Style: crisp pixel art, about 40 colours, no soft gradients.
+
+
+=== PROMPT 5: E01 Bone Runner ===
+Save as: dh_e01_bone_runner.png
+
+Same game and same pixel-art style as the guardroom mock-up. Make one sprite sheet for an enemy, 1536 x 1024, flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 5 rows. Every cell is exactly 192 x 192 pixels, starting at the top-left corner of the picture; the strip left over at the bottom stays plain magenta. One figure per cell, centred, feet on the same line in every cell, about 150 pixels tall. Nothing crosses a cell edge.
+- Rows, top to bottom, are the direction it faces: row 1 toward the viewer (south), row 2 south-west, row 3 west (left), row 4 north-west, row 5 away from the viewer (north).
+- Columns: 1 to 4 are a four-frame run cycle. Column 5: arms raised high, about to lunge. Column 6: lunging forward, claws out. Column 7: knocked back by a hit. Column 8: bursting apart, bones scattering.
+- Game camera in every cell: above and in front, top-down three-quarter.
+- Flat magenta everywhere else. No ground shadow, no labels, no numbers, no text, no watermark.
+
+The creature: a Bone Runner. A lean ivory skeleton in a rusty red loincloth, hunched and fast, long clawed fingers, empty eye sockets with a faint ember glow. Same look as the skeletons in the mock-up.
+
+Style: crisp pixel art, about 24 colours, strong silhouette, no soft gradients.
+
+
+=== PROMPT 6: E02 Crypt Archer ===
+Save as: dh_e02_crypt_archer.png
+
+Same game, style, grid and rules as the Bone Runner sheet you just made: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line, about 150 pixels tall, nothing crossing a cell edge, no shadow, no text.
+
+Columns: 1 to 4 a four-frame walk cycle with the bow held low. Column 5: nocking an arrow. Column 6: bow fully drawn, string visibly pulled back. Column 7: just loosed, string forward. Column 8: collapsing, hood and bones falling apart.
+
+The creature: a Crypt Archer. A skeletal archer in a ragged dark red hood and short cape, a long bent bow, a quiver on its back. Same look as the hooded archer in the mock-up.
+
+Style: crisp pixel art, about 24 colours, strong silhouette.
+
+
+=== PROMPT 7: E03 Iron Revenant ===
+Save as: dh_e03_iron_revenant.png
+
+Same game, style, grid and rules as the last two enemy sheets: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line, nothing crossing a cell edge, no shadow, no text. This one is bigger: about 175 pixels tall and broad.
+
+Columns: 1 to 4 a slow, heavy four-frame walk with the shield held in front. Column 5: shield lifted aside and sword raised overhead. Column 6: sword brought down in a heavy strike. Column 7: guard open after the strike, shield low, off balance. Column 8: armour collapsing empty to the floor.
+
+The creature: an Iron Revenant. Blackened iron plate armour with nothing alive inside, a huge kite shield, a heavy sword, a single glowing red visor slit.
+
+Style: crisp pixel art, about 24 colours, strong silhouette.
+
+
+=== PROMPT 8: E04 Grave Rat and G01 Ossuary generator ===
+Save as: dh_e04_rat_g01_ossuary.png
+
+Same game and style. Make one sheet, 1536 x 1024, flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 5 rows of 192 x 192 cells from the top-left corner; the strip left over at the bottom stays plain magenta. One subject per cell, centred. Nothing crosses a cell edge. No shadow, no labels, no text.
+- Rows 1, 2 and 3 are a Grave Rat, small in its cell (about 90 pixels long): row 1 facing the viewer (south), row 2 facing west (left), row 3 facing away (north). Columns 1 to 4 a four-frame scurry. Column 5 crouched to bite. Column 6 biting, jaws open. Column 7 knocked back. Column 8 a small puff of dust and fur where it died.
+- Rows 4 and 5 are an Ossuary, a bone pile that spawns monsters, about 170 pixels wide, seen from the game camera. Row 4: columns 1 to 4 idle, with a sickly green glow slowly pulsing inside the pile; columns 5 to 8 warning, the glow flaring brighter each frame and bones lifting. Row 5: columns 1 to 6 the pile breaking apart and collapsing to rubble; columns 7 and 8 the flat rubble left behind.
+
+The rat: grey fur, pale blind eyes, long bare tail, low four-legged shape.
+The Ossuary: a heaped mound of skulls and long bones around a cracked stone urn.
+
+Style: crisp pixel art, about 24 colours each.

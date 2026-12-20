@@ -1,0 +1,65 @@
+Dungeonheart art prompts, set 5: World 3, The Fungal Kingdom (design p.9 to p.13). Written 18 Dec 2026.
+
+=== PROMPT 20: E07 Sporeling ===
+Save as: dh_e07_sporeling.png
+
+Back to sprite sheets for the game, World 3, The Fungal Kingdom. Same style, grid and rules as the Bone Runner sheet: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame waddling run. Column 5: stopping and starting to swell, pale cracks opening in the cap. Column 6: swollen to twice the size, cracks glowing, about to burst (keep it inside the cell). Column 7: flinching from a hit. Column 8: burst: a ring of orange spore cloud and cap fragments, no body left.
+
+The creature: the Sporeling. A small walking mushroom about 110 pixels tall in columns 1 to 5: a fat orange cap with pale spots, a stubby pale stalk body, two tiny root feet, two small angry eyes under the cap rim.
+
+=== PROMPT 21: E08 Mycelial Spitter ===
+Save as: dh_e08_mycelial_spitter.png
+
+Same game, style, grid and rules: 1536 x 1024, flat pure magenta, 8 columns by 5 rows of 192 x 192 cells, rows facing south, south-west, west, north-west, north, one figure per cell, feet on the same line, about 150 pixels tall, no shadow, no text.
+
+Columns: 1 to 4 a slow four-frame shambling walk. Column 5: feet planted wide, the shoulder sacs swelling and flashing bright yellow-green (the warning). Column 6: leaning back and spitting a glob of spores up into the air from a mouth in its chest. Column 7: flinching from a hit. Column 8: collapsed into a rotting heap of fungus.
+
+The creature: the Mycelial Spitter. A hunched green fungal humanoid, body of matted moss and mycelium, two big bulbous spore sacs on its shoulders, shelf fungus growing down its back, no clear face, only a dark puckered mouth in the chest, root-like feet.
+
+=== PROMPT 22: E09 Root Stalker ===
+Save as: dh_e09_root_stalker.png
+
+Same game, style, grid and rules: 1536 x 1024, flat pure magenta, 8 columns by 5 rows of 192 x 192 cells, rows facing south, south-west, west, north-west, north, one figure per cell, feet on the same line, about 165 pixels tall, no shadow, no text.
+
+Columns: 1 to 4 a four-frame prowling walk. Column 5: sinking into the ground, only the top half showing above a ring of cracked earth. Column 6: bursting up out of the ground with both thorn arms raised high, clods of earth flying (keep inside the cell). Column 7: slumped and dazed after the attack, arms hanging (this is when it can be hurt). Column 8: fallen apart into a pile of dead roots.
+
+The creature: the Root Stalker. A tall lean predator made of dark bark and tangled roots, long arms ending in bundles of thorns, a narrow head like a split log with two amber eyes, moss on the shoulders.
+
+=== PROMPT 23: World 3 pieces ===
+Save as: dh_w3_pieces.png
+
+Same game and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, standing on the same line across each row, nothing crossing a cell edge, no shadow, no text.
+
+- Row 1: the Spore Nest, a monster nest: a swollen fungus mound about 170 pixels wide and 160 tall, olive and violet, with a dark opening in the front and small amber mushrooms on top. Cells 1 to 4: idle, breathing slowly. Cells 5 to 8: about to spawn, swelling more each frame with amber spores puffing from the opening.
+- Row 2: the Spore Nest destroyed, 6 frames in cells 1 to 6: splitting, bursting, collapsing, a deflated heap with drifting spores, smaller heap, flat remains. Cells 7 and 8 empty magenta.
+- Row 3: a thick thorny root bursting straight up out of the floor, seen from the game camera, about 90 pixels wide and up to 170 tall: cells 1 to 3 rising (tip, half, nearly full), cell 4 full height with thorns spread, cells 5 and 6 pulling back down. Cells 7 and 8: a low mound of cracked, moving earth about 110 pixels wide (something tunnelling underneath), two frames.
+- Row 4: a floating cloud of amber and olive spores about 150 pixels across, four frames in cells 1 to 4 (swirling), then cells 5 to 8 the same cloud thinning away.
+- Row 5: a giant puffball mushroom obstacle about 150 pixels wide (cell 1), the same split and leaking spores (cell 2), burst flat (cell 3), a cluster of tall violet mushrooms (cell 4), a fallen log covered in shelf fungus (cell 5), cells 6 to 8 empty magenta.
+
+=== PROMPT 24: B03 Mycelial Queen ===
+Save as: dh_b03_mycelial_queen.png
+
+Same game and style. The third boss, one sheet, 1536 x 1024, flat pure magenta, a strict grid of 6 columns by 4 rows of 256 x 256 cells. One figure per cell, centred, lowest point on the same line in every cell, about 230 pixels tall and no wider than 240, nothing crossing a cell edge, no shadow, no text. She is rooted to the spot and always faces the viewer.
+
+- Row 1: cells 1 to 4 a four-frame idle sway, cap closed; cell 5 both arm-tendrils raised, scattering spores; cell 6 one great root arm slammed down to the ground in front of her.
+- Row 2: cell 1 recoiling from a hit; cells 2 to 4 her cap lifted and her core exposed: a glowing orange heart of spores in her chest, three frames pulsing; cell 5 hunched and enraged, cap cracked; cell 6 enraged idle, first frame.
+- Row 3: cells 1 to 3 enraged idle, three more frames (cap cracked, spores streaming); cell 4 enraged, tendrils raised; cell 5 enraged, root arm slammed down; cell 6 enraged with her core exposed.
+- Row 4: cells 1 to 5 her death: cap splitting, core bursting, collapsing, a rotting heap, a flat heap with a few small mushrooms. Cell 6 empty magenta.
+
+The boss: the Mycelial Queen. A towering mushroom monarch: an enormous violet and olive cap like a crown with a frill of gills, a pale stalk torso with a suggestion of a face high under the cap, long root tendrils for arms, a skirt of roots spreading into the ground, luminous orange spores drifting around her.
+
+=== PROMPT 25: World 3 tile set, The Fungal Kingdom ===
+Save as: dh_tiles_w3.png
+
+Now the tile sheet for the third world. Make it exactly like the tile sheets you made for the keep and the crypts: the same 8 by 8 grid of square tiles filling the whole picture edge to edge with no gaps, the same camera for every tile, and the same job for every one of the 64 cells in the same position. Only the world changes.
+
+The Fungal Kingdom: a cavern overgrown with fungus. Olive and dark green, violet, amber spores. So:
+- Row 1 floors: packed dark earth with moss (four plain variants, two with small roots across them, one with tiny amber mushrooms in a corner, one with a damp dark patch).
+- Rows 2 and 3 wall faces (upper halves in row 2, lower halves directly beneath in row 3): three plain variants of earthen cavern wall bound with roots, one with a cluster of glowing amber mushrooms (the light source), one with hanging violet moss, one with a thick root column, one cracked with spores leaking (a secret wall), one with a round door of woven roots.
+- Row 4 wall tops seen from above: dark olive earth and root tangle, same eight shapes as before.
+- Row 5 doors and gates: gate of thorny roots closed, the same pulled back, open dark opening, door with a brass keyhole plate grown over with moss, door bound by a glowing amber seal, the same seal broken, steps leading down, a glowing amber exit rune circle on the floor.
+- Row 6 floor hazards from above: a spore puddle dormant (dull olive pool), the puddle starting to bubble, the puddle erupting bright amber, a pressure plate, a root grate, a floor tile with a carved green rune, one with an orange rune, a cracked floor tile with a faint glow beneath.
+- Row 7 obstacles on a floor tile: a boulder with moss, a cluster of tall violet mushrooms, a rotten stump, a tangle of thick roots, a giant pale puffball mushroom (round, soft, breakable), a brazier of amber spore-light, an empty stone pedestal, a small shrine with an amber glow.
+- Row 8 more floors: two tiles of soft violet moss carpet (middle and edge), two of flat pale mushroom-cap paving, two of mossy flagstones, two of earth with scattered spores and a small bone.

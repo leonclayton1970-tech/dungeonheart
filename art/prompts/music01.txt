@@ -1,0 +1,14 @@
+New job in the same game: the music for World 1, The Forgotten Keep. I need it as note data, not audio, because the game plays it live on the console's sound chip.
+
+Please compose a 32-bar loop in 4/4 at 132 BPM and write it to a downloadable file called dh_music_w1.json, made with your code tool, then give me the download link.
+
+File format, exactly:
+{"bpm": 132, "steps": 512, "tracks": {"bass": [...], "pad_a": [...], "pad_b": [...], "lead": [...], "drums": [...], "hat": [...]}}
+- Every track is an array of exactly 512 integers, one per sixteenth note (16 per bar, 32 bars).
+- For bass, pad_a, pad_b and lead: 0 means nothing happens on this step (a sounding note keeps sounding), 255 means note off, any other number is a MIDI note number that starts on this step. Each of these tracks plays one note at a time.
+- Ranges: bass 28 to 52, pad_a and pad_b 55 to 76 (together they hold the harmony), lead 64 to 88.
+- drums: 0 nothing, 1 kick, 2 snare. hat: 0 nothing, 1 closed hi-hat.
+
+The music: an original arcade fantasy theme in A minor for a torchlit keep full of skeletons. Energetic and driving, heroic but uneasy. A clear four-bar motif stated in bars 1 to 4, answered in bars 5 to 8, developed through a middle section in bars 17 to 24, and returning in bars 25 to 32. Bar 32 must lead straight back into bar 1 with no seam.
+
+It plays in three layers, so write it this way: bass and pads alone must sound complete and calm (the base layer); drums and hat join when danger rises; the lead joins last when the dungeon is angry. Give the lead real melody with rests and held notes, not a constant stream. Check before you answer that every array has exactly 512 entries and every note is inside its range.

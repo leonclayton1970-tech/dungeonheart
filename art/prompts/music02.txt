@@ -1,0 +1,7 @@
+Thank you, the World 1 score is in the game. Now the same job for World 2, The Hollow Crypts, in exactly the same file format, as a downloadable file called dh_music_w2.json made with your code tool.
+
+Same rules: 32 bars of 4/4 at 132 BPM, six tracks of exactly 512 integers each (bass, pad_a, pad_b, lead, drums, hat), 0 = nothing on this step, 255 = note off, otherwise a MIDI note that starts on this step; bass 28 to 52, pad_a and pad_b 55 to 76, lead 64 to 88; drums 0 / 1 kick / 2 snare; hat 0 / 1.
+
+The music: an original theme in D minor for cold burial vaults haunted by wraiths and chanting bone priests. Colder and more solemn than the keep, but it must still drive forward, because it is an action game. A chant-like four-bar motif that moves mostly by step, a sparser lead with long held notes and a few wide leaps, a walking bass that outlines D minor, B flat, G minor and A. Middle section in bars 17 to 24 that lifts to F major for four bars and falls back. Bar 32 leads straight back into bar 1.
+
+Layers as before: bass and pads alone must sound complete; drums and hat join when danger rises (make the drum pattern half-time, heavy and slow feeling, with busier hats in the last eight bars); the lead joins last. Check every array has exactly 512 entries and every note is inside its range.

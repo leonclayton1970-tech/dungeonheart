@@ -1,0 +1,65 @@
+Dungeonheart art prompts, set 7: World 5, The Infernal Forge (design p.9 to p.14). Written 18 Dec 2026.
+
+=== PROMPT 32: E13 Forge Imp ===
+Save as: dh_e13_forge_imp.png
+
+Sprite sheets for the fifth world of the game, The Infernal Forge: a ruined smithy and foundry of soot-black iron, copper, orange fire and yellow highlights. Same style, grid and rules as the Bone Runner and Drowned Knight sheets: 1536 x 1024, flat pure magenta (#FF00FF), 8 columns by 5 rows of 192 x 192 cells from the top-left corner, rows facing south, south-west, west, north-west, north. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame scampering run. Column 5: stopped, one arm drawn back with a ball of fire growing in the hand. Column 6: arm flung forward, the fire just thrown (do not draw the fireball itself). Column 7: flinching from a hit. Column 8: dead, a small heap of ash and two charcoal horns.
+
+The creature: the Forge Imp. A small wiry red imp about 110 pixels tall with charcoal-black horns, a thin tail, big pointed ears, yellow eyes and hands wreathed in small flames.
+
+=== PROMPT 33: E14 Molten Golem ===
+Save as: dh_e14_molten_golem.png
+
+Same world, style, sheet size, magenta ground, 8 by 5 grid of 192 x 192 cells and row directions (south, south-west, west, north-west, north) as the Forge Imp sheet. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame slow heavy walk. Column 5: stopped, one huge arm raised high above its head, seams blazing. Column 6: the arm slammed down into the ground in front of it. Column 7: flinching from a hit. Column 8: dead, a pile of cooling black blocks with a dull red glow.
+
+The creature: the Molten Golem. A hulking golem about 175 pixels tall and nearly as wide, built of rough obsidian blocks with bright orange molten seams between them, glowing shoulders, a small head sunk between them with two white-hot eyes, fists like anvils.
+
+=== PROMPT 34: E15 Cinder Witch ===
+Save as: dh_e15_cinder_witch.png
+
+Same world, style, sheet size, magenta ground, 8 by 5 grid of 192 x 192 cells and row directions (south, south-west, west, north-west, north) as the Forge Imp sheet. One figure per cell, feet on the same line in every cell of a row, nothing crossing a cell edge, no shadow, no glow painted on the magenta, no text.
+
+Columns: 1 to 4 a four-frame gliding walk, robes trailing. Column 5: stopped, both hands raised, the three sparks spinning faster. Column 6: hands thrown down toward the floor, casting. Column 7: flinching from a hit. Column 8: dead, an empty heap of charred robes with a fallen ember crown.
+
+The creature: the Cinder Witch. A gaunt figure about 155 pixels tall in charred black and ash-grey robes with glowing orange hems, a crown of floating embers above her hood, a face hidden in shadow with two orange eyes, and three bright sparks circling her.
+
+=== PROMPT 35: World 5 pieces ===
+Save as: dh_w5_pieces.png
+
+Same world and style. One sheet, 1536 x 1024, flat pure magenta, a strict grid of 8 columns by 5 rows of 192 x 192 cells from the top-left corner (leave the bottom 64 pixels empty magenta). One object per cell, centred, standing on the same line across each row, nothing crossing a cell edge, no shadow, no text.
+
+- Row 1: the Forge Gate, a monster generator: a squat iron furnace about 170 pixels wide and 170 tall with a barred mouth full of fire, rivets, a short chimney and chains. Cells 1 to 4: idle, the fire flickering. Cells 5 to 8: about to spawn, the bars glowing white-hot and flames licking out more each frame.
+- Row 2: the Forge Gate destroyed, 6 frames in cells 1 to 6: cracking, splitting, exploding in fire, collapsed plates, smoking wreck, cold wreck. Cells 7 and 8 empty magenta.
+- Row 3: a pillar of flame bursting straight up out of the floor, seen from the game camera, about 100 pixels wide and up to 170 tall: cells 1 to 3 rising (small, half, nearly full), cell 4 full height, cells 5 and 6 dying down to a flicker. Cells 7 and 8: a ring of glowing orange embers lying on the floor about 150 pixels across, two frames (a mark that warns where fire will come).
+- Row 4: cells 1 to 4 a fireball about 60 pixels across with a short tail, four frames spinning (an enemy shot). Cells 5 to 8: the same fireball bursting, four frames.
+- Row 5: cells 1 to 4 a burst of molten lava splashing up from the floor about 150 pixels across, four frames (rising, full, falling, fading). Cells 5 to 8 empty magenta.
+
+=== PROMPT 36: B05 Furnace Tyrant ===
+Save as: dh_b05_furnace_tyrant.png
+
+Same game and style. The fifth boss, one sheet, 1536 x 1024, flat pure magenta, a strict grid of 6 columns by 4 rows of 256 x 256 cells. One figure per cell, centred, feet on the same line in every cell, about 235 pixels tall and no wider than 240, nothing crossing a cell edge, no shadow, no text. He always faces the viewer.
+
+- Row 1: cells 1 to 4 a four-frame idle, breathing smoke, the furnace door in his chest shut; cell 5 hammer arm raised high; cell 6 hammer slammed down to the ground in front of him.
+- Row 2: cell 1 recoiling from a hit; cells 2 to 4 the furnace door in his chest swung open and his core exposed: a white-hot molten heart, three frames pulsing; cell 5 hunched and enraged, the hammer head broken off; cell 6 enraged idle, first frame.
+- Row 3: cells 1 to 3 enraged idle, three more frames (seams blazing, broken hammer, chains flying); cell 4 enraged, both arms raised, calling up lava; cell 5 enraged, hurling a fireball with his free hand; cell 6 enraged with the chest open and the core exposed.
+- Row 4: cells 1 to 5 his death: staggering, the core going dark, falling to his knees, collapsing, a heap of cold iron. Cell 6 empty magenta.
+
+The boss: the Furnace Tyrant. A giant iron demon: a horned helm-like head with burning eye slits, a barrel body that is a furnace with a barred door in the chest, one arm ending in a huge forge hammer, the other a clawed gauntlet, broken chains hanging from wrists and shoulders, molten orange seams.
+
+=== PROMPT 37: World 5 tile set, The Infernal Forge ===
+Save as: dh_tiles_w5.png
+
+Now the tile sheet for the fifth world. Make it exactly like the tile sheets you made for the keep, the crypts, the fungal kingdom and the drowned temple: the same 8 by 8 grid of square tiles filling the whole picture edge to edge with no gaps, the same camera for every tile, and the same job for every one of the 64 cells in the same position, except for the last two cells of row 6 and the last four cells of row 8, described below. Only the world changes.
+
+The Infernal Forge: a ruined smithy and foundry. Soot-black iron, copper, orange fire, yellow highlights. So:
+- Row 1 floors: soot-dark iron and stone plates (four plain variants, two with rivets and a seam, one with a scatter of ash and cinders, one with a scorch mark).
+- Rows 2 and 3 wall faces (upper halves in row 2, lower halves directly beneath in row 3): three plain variants of blackened brick and iron plate wall, one with a glowing forge lantern (the light source), one with hanging chains, one with a thick copper pipe column, one cracked with firelight leaking through (a secret wall), one with a round iron furnace door.
+- Row 4 wall tops seen from above: black iron and brick, same eight shapes as before.
+- Row 5 doors and gates: iron portcullis closed, the same raised, open dark opening, door with a brass keyhole plate, door bound by a glowing orange seal, the same seal broken, steps leading down, a glowing orange exit rune circle on the floor.
+- Row 6 floor hazards from above: a furnace vent in the floor dormant (a dark iron grille), the vent glowing orange and smoking, the vent roaring with a jet of flame, a pressure plate, an iron grate, a floor tile with a carved pale blue rune, then cells 7 and 8 molten lava seen from above, bright orange and yellow with a dark crust (two frames of the same tile so it can animate, and it must tile seamlessly in every direction).
+- Row 7 obstacles on a floor tile: an anvil, a stack of iron ingots, a quenching trough, a broken forge bellows, a wooden crate of coal (soft, breakable), a brazier of orange flame, an empty stone pedestal, a small shrine with an orange glow.
+- Row 8: two tiles of copper plate floor (middle and edge), two of brass grating paving, then cells 5 and 6 a conveyor belt seen from above that carries things to the right (east): dark rubber slats with yellow arrow chevrons pointing right, two frames with the chevrons shifted half a step so it can animate, seamless left to right; then cells 7 and 8 the same conveyor belt carrying things downwards (south, towards the viewer), chevrons pointing down, two frames, seamless top to bottom.

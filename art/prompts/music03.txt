@@ -1,0 +1,44 @@
+=== PROMPT 3: World 3 score ===
+Thank you for the fungal kingdom art. Now a score for World 3, The Fungal Kingdom, in exactly the same file format as dh_music_w1.json and dh_music_w2.json, as a downloadable file called dh_music_w3.json made with your code tool. Please make no picture for this one.
+
+Same rules: 32 bars of 4/4 at 132 BPM, six tracks of exactly 512 integers each (bass, pad_a, pad_b, lead, drums, hat), 0 = nothing on this step, 255 = note off, otherwise a MIDI note that starts on this step; bass 28 to 52, pad_a and pad_b 55 to 76, lead 64 to 88; drums 0 / 1 kick / 2 snare; hat 0 / 1.
+
+The music: an original theme in E Phrygian for a cavern overgrown with giant fungus, where things swell and burst. Uneasy, creeping and a little playful, but it must still drive forward, because it is an action game. A bouncing, off-beat bass figure on E with the flat second (F) leaning on it, pads that move in slow parallel thirds, a lead built from short hopping three-note cells with rests between them and one long sliding line in bars 13 to 16. Middle section in bars 17 to 24 that moves to A minor and thins out before it builds back. Bar 32 leads straight back into bar 1.
+
+Layers as before: bass and pads alone must sound complete; drums and hat join when danger rises (a syncopated kick, snare on beat 4 of every other bar, hats in off-beat pairs); the lead joins last. Check every array has exactly 512 entries and every note is inside its range.
+
+=== PROMPT 4: World 4 score ===
+Thank you. Now a score for World 4, The Drowned Temple, in exactly the same file format, as a downloadable file called dh_music_w4.json made with your code tool. Please make no picture for this one.
+
+Same rules: 32 bars of 4/4 at 132 BPM, six tracks of exactly 512 integers each (bass, pad_a, pad_b, lead, drums, hat), 0 = nothing on this step, 255 = note off, otherwise a MIDI note that starts on this step; bass 28 to 52, pad_a and pad_b 55 to 76, lead 64 to 88; drums 0 / 1 kick / 2 snare; hat 0 / 1.
+
+The music: an original theme in B minor (Dorian, with G sharp) for a sunken sandstone temple of turquoise water, sirens and a sea beast. Wide, rolling and grave, like a swell, but it must still drive forward, because it is an action game. A bass that rolls in broken fifths and octaves like waves (B, F sharp, B above, then down), pads that swell on long suspended chords (B minor, E major, G major, F sharp minor), a lead that sings a long arching eight-bar melody with a siren-like rising call of a fifth at the start of each phrase. Middle section in bars 17 to 24 that sinks to G major and grows quiet before the swell returns. Bar 32 leads straight back into bar 1.
+
+Layers as before: bass and pads alone must sound complete; drums and hat join when danger rises (kick on 1 and the and of 2, snare on 3, rolling sixteenth hats that rise and fall); the lead joins last. Check every array has exactly 512 entries and every note is inside its range.
+
+=== PROMPT 5: World 5 score ===
+Thank you. Now a score for World 5, The Infernal Forge, in exactly the same file format, as a downloadable file called dh_music_w5.json made with your code tool. Please make no picture for this one.
+
+Same rules: 32 bars of 4/4 at 132 BPM, six tracks of exactly 512 integers each (bass, pad_a, pad_b, lead, drums, hat), 0 = nothing on this step, 255 = note off, otherwise a MIDI note that starts on this step; bass 28 to 52, pad_a and pad_b 55 to 76, lead 64 to 88; drums 0 / 1 kick / 2 snare; hat 0 / 1.
+
+The music: an original theme in C minor for a ruined foundry of hammers, conveyor belts and furnace vents. Hard, mechanical and relentless, like machinery, and it must drive forward, because it is an action game. A hammering bass ostinato in steady eighth notes on C with stabs up to E flat and G, pads that hold stark open fifths and move to A flat and B flat, a lead that is a stern march-like fanfare in dotted rhythms with a rising answer every fourth bar. Middle section in bars 17 to 24 that climbs by step (C minor, D flat, E flat, F minor) like pressure building, then drops back. Bar 32 leads straight back into bar 1.
+
+Layers as before: bass and pads alone must sound complete; drums and hat join when danger rises (kick on every beat like a drop hammer, snare on 2 and 4, hats in steady sixteenths with a gap on each fourth beat); the lead joins last. Check every array has exactly 512 entries and every note is inside its range.
+
+=== PROMPT 6: World 6 score ===
+Thank you. Now a score for World 6, The Living Labyrinth, in exactly the same file format, as a downloadable file called dh_music_w6.json made with your code tool. Please make no picture for this one.
+
+Same rules: 32 bars of 4/4 at 132 BPM, six tracks of exactly 512 integers each (bass, pad_a, pad_b, lead, drums, hat), 0 = nothing on this step, 255 = note off, otherwise a MIDI note that starts on this step; bass 28 to 52, pad_a and pad_b 55 to 76, lead 64 to 88; drums 0 / 1 kick / 2 snare; hat 0 / 1.
+
+The music: an original theme in F sharp minor for a dungeon that has become a living body and whose walls move. Uneasy and pulsing, like a heartbeat, but it must still drive forward, because it is an action game. A bass that beats in pairs like a heart (two notes, rest, two notes, rest) on F sharp, sliding to G and back so the ground never feels safe; pads that move in slow chromatic steps against each other (F sharp minor, G major, F sharp minor, E minor); a lead that winds in small intervals and tritones, a searching phrase that keeps returning to C natural. Middle section in bars 17 to 24 where everything tightens (shorter notes, rising a semitone every two bars), then releases. Bar 32 leads straight back into bar 1.
+
+Layers as before: bass and pads alone must sound complete; drums and hat join when danger rises (kick on beats 1 and 3 with an extra kick just before beat 3 like a heartbeat, snare on 4, hats on the off-beats); the lead joins last. Check every array has exactly 512 entries and every note is inside its range.
+
+=== PROMPT 7: World 7 score ===
+Thank you. Now the last score, for World 7, The Dungeonheart, in exactly the same file format, as a downloadable file called dh_music_w7.json made with your code tool. Please make no picture for this one.
+
+Same rules: 32 bars of 4/4 at 132 BPM, six tracks of exactly 512 integers each (bass, pad_a, pad_b, lead, drums, hat), 0 = nothing on this step, 255 = note off, otherwise a MIDI note that starts on this step; bass 28 to 52, pad_a and pad_b 55 to 76, lead 64 to 88; drums 0 / 1 kick / 2 snare; hat 0 / 1.
+
+The music: an original theme in D minor for the last chamber, where the heart of the dungeon hangs behind a breaking seal. Grand, fateful and urgent, the end of the journey, and it must drive forward, because it is an action game. A bass that strides in octaves on D with a falling line (D, C, B flat, A) every four bars; pads that hold tall chords (D minor, B flat major, G minor, A major) with a suspended fourth resolving on the A; a lead that states a noble eight-bar theme rising through the D minor triad to a high A, then answers it a third higher. Middle section in bars 17 to 24 that turns to F major for a moment of hope, then falls back through G minor and A major to D minor. Bar 32 leads straight back into bar 1.
+
+Layers as before: bass and pads alone must sound complete; drums and hat join when danger rises (kick on 1, the and of 2, and 3; snare on 2 and 4; driving sixteenth hats); the lead joins last. Check every array has exactly 512 entries and every note is inside its range.

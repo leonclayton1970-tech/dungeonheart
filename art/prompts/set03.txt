@@ -1,0 +1,106 @@
+DUNGEONHEART art prompts, set 3: World 1 tiles, pickups, effects, Gatewarden, title (LLD p.4, p.11, p.13, p.17, p.18)
+
+=== PROMPT 9: World 1 tile set, The Forgotten Keep ===
+Save as: dh_tiles_w1.png
+
+Same game and same pixel-art style as the guardroom mock-up. Make one tile sheet, 1024 x 1024, for building rooms like that guardroom out of square tiles.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 8 rows. Every cell is exactly 128 x 128 pixels and is completely filled by one square tile, edge to edge. No gaps, no gutters, no borders between cells, no labels, no text.
+- Every tile is seen exactly as in the mock-up: floors from straight above, wall faces from the front. Light from the upper left. The same slate stone and mortar colours throughout, so any tile sits beside any other.
+- Row 1: eight slate flagstone floor tiles, each a full square of floor that repeats seamlessly beside the others: four plain variants, two with cracks, one with scattered rubble, one with an old dark stain.
+- Row 2: eight tiles of the front face of a stone block wall, upper half (the top of the wall face, with a ledge along its top edge): three plain variants, one with a lit torch in an iron bracket, one with the top half of a torn crimson banner, one with the top half of a stone pillar, one cracked and crumbling (a secret wall), one with the top half of an arched wooden door.
+- Row 3: the lower halves that sit directly under each tile of row 2, in the same order: three plain wall bases meeting the floor, the wall under the torch with warm light on it, the bottom half of the banner, the pillar base, the cracked wall base with loose stones, the bottom half of the wooden door.
+- Row 4: eight tiles of the top of a thick wall seen from straight above (dark capstones): plain, plain variant, left edge, right edge, top edge, bottom edge, outer corner, inner corner.
+- Row 5: door and gate tiles seen from the front, each a full tile: iron portcullis closed, portcullis raised, wooden door open (dark doorway), door with a gold keyhole plate, door bound by a glowing amber seal, the same seal broken, stone stairs leading down (seen from above), a glowing exit rune circle on the floor (seen from above).
+- Row 6: floor hazards and features seen from straight above: spike trap with spikes down (holes only), spikes half raised, spikes fully up, a pressure plate, a round drain grate, a floor tile with a carved amber rune, a floor tile with a carved cyan rune, a cracked floor tile with a faint glow beneath.
+- Row 7: obstacles on a floor tile seen in the game view: wooden barrel, wooden crate, broken pillar stump, heap of rubble, weapon rack, brazier with fire, stone pedestal (empty), stone shrine pedestal glowing amber.
+- Row 8: eight more floor tiles for variety: two worn carpet tiles in faded crimson with gold trim (middle and edge), two wooden plank floor tiles, two mossy flagstones, two flagstones with scattered bones.
+
+Style: crisp pixel art, handcrafted pixel clusters, deep stone shadows, about 40 colours: slate, gold torchlight, crimson. Nothing glossy.
+
+
+=== PROMPT 10: pickups and interface icons ===
+Save as: dh_pickups.png
+
+Same game and style. Make one icon sheet, 1024 x 1024, flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 8 rows of 128 x 128 cells. One object per cell, centred, about 96 pixels across, nothing crossing a cell edge. No shadow, no glow on the magenta, no labels, no text.
+- Row 1: a loaf of bread; a roast feast on a platter; a brass key; an amber seal fragment (a shard of a broken glowing disc); a small pile of gold coins; an open treasure chest full of gold; a blue-white pulse shard (a crackling crystal splinter); a red heart-shaped gem.
+- Row 2: six rune stones, each a rounded stone with a glowing carved symbol and its own colour and symbol shape: ember (orange flame), storm (yellow lightning fork), ice (pale blue snow crystal), void (violet spiral), venom (green droplet), light (white-gold sun). Then cell 7 a plain amber soulstone crystal in a bronze ring, and cell 8 the same crystal dimmed and grey.
+- Row 3: the same six rune stones as row 2, brighter, with a sparkle, for a pickup shimmer frame; cells 7 and 8 empty magenta.
+- Row 4: a closed treasure chest; a closed wooden door icon; a skull; a small bronze shield; a heart outline; a full heart; a lightning-ring burst icon; a stylised beating heart with veins (pressure icon).
+- Rows 5 to 8: plain magenta, empty.
+
+Style: crisp pixel art with a dark outline around each object so it reads on any floor, about 32 colours.
+
+
+=== PROMPT 11: shots and effects ===
+Save as: dh_fx.png
+
+Same game and style. Make one effects sheet, 1024 x 1024, on a flat pure BLACK (#000000) ground (these are drawn as glowing light in the game, so black means nothing).
+
+Layout rules, these matter most:
+- A strict grid of 8 columns and 8 rows of 128 x 128 cells. One effect per cell, centred, nothing crossing a cell edge. No labels, no text.
+- Row 1: the hero's basic amber bolt, a short bright streak with a hot core, flying toward: right, down-right, down, down-left (cells 1 to 4); then four frames of it bursting into sparks on impact (cells 5 to 8).
+- Row 2: ember fireball, same layout: four directions, then four frames of a small fiery explosion.
+- Row 3: storm bolt, a jagged yellow-white lightning dart: four directions, then four frames of a crackling arc burst.
+- Row 4: ice shard, pale blue crystal splinter: four directions, then four frames of shattering frost.
+- Row 5: void beam segment, violet-black with a bright edge: four directions, then four frames of a dark implosion.
+- Row 6: venom glob, sickly green: four directions, then four frames of a spreading green cloud.
+- Row 7: light lance, white-gold: four directions, then four frames of a radiant starburst.
+- Row 8: eight frames of a large amber shockwave ring expanding from small to filling the cell, getting thinner and fainter as it grows.
+
+Style: crisp pixel art, saturated colours, bright cores, no soft airbrushed gradients.
+
+
+=== PROMPT 12: enemy shots, spawn and death effects ===
+Save as: dh_fx2.png
+
+Same game and style, same rules as the effects sheet you just made: 1024 x 1024, flat pure BLACK ground, 8 by 8 grid of 128 x 128 cells, one effect per cell, centred, no text.
+
+- Row 1: a bone arrow flying toward right, down-right, down, down-left (cells 1 to 4); a red enemy fire bolt in the same four directions (cells 5 to 8).
+- Row 2: eight frames of a creature materialising: a ring of sickly green light on the floor that tightens while a column of light rises, ending in a flash.
+- Row 3: eight frames of a bone-coloured burst: a creature dying, bones and dust flying outward and fading.
+- Row 4: eight frames of a large explosion in orange and gold with debris, for a destroyed monster nest.
+- Row 5: eight frames of a floor warning marker: a red-orange ring on the ground that pulses brighter, seen from above.
+- Row 6: eight frames of a shield flare: a curved amber arc of light that flashes and fades.
+- Row 7: eight frames of a pickup sparkle: small gold stars twinkling and fading.
+- Row 8: eight frames of a ground shockwave travelling in a straight line: a cracked, glowing orange wave front seen from above, moving left to right across the eight cells.
+
+Style: crisp pixel art, saturated colours, bright cores.
+
+
+=== PROMPT 13: B01 Gatewarden ===
+Save as: dh_b01_gatewarden.png
+
+Same game and style. Make one sprite sheet for the first boss, 1536 x 1024, flat pure magenta (#FF00FF) ground.
+
+Layout rules, these matter most:
+- A strict grid of 6 columns and 4 rows. Every cell is exactly 256 x 256 pixels. One figure per cell, centred, feet on the same line in every cell, about 220 pixels tall. Nothing crosses a cell edge.
+- Row 1, facing the viewer (south): cells 1 to 4 a heavy four-frame walk with shield raised in front; cell 5 axe raised high overhead (wind-up); cell 6 axe slammed into the ground in front of him.
+- Row 2, facing left (west): the same six poses.
+- Row 3, facing away (north), seen from behind: the same six poses.
+- Row 4: cell 1 facing south, shield shattering; cell 2 facing south without the shield, roaring, chest rune blazing; cell 3 facing south, both hands driving the axe into the floor (ground wave attack); cells 4, 5 and 6 three frames of him collapsing: staggering, to his knees, fallen in a heap of armour.
+- Game camera in every cell: above and in front, top-down three-quarter.
+- Flat magenta everywhere else. No ground shadow, no labels, no numbers, no text, no watermark.
+
+The boss: the Gatewarden. A huge armoured ogre, twice the hero's height and three times his bulk. Dull iron plate and chainmail, a massive double-bladed axe in the right hand, a great battered tower shield on the left arm, a glowing orange rune set in the chest plate, small furious eyes under a horned iron cap.
+
+Style: crisp pixel art, about 40 colours, strong silhouette, no soft gradients.
+
+
+=== PROMPT 14: title picture ===
+Save as: dh_title.png
+
+Same game. Make the title screen picture, 1536 x 1152 (4:3), detailed arcade pixel art.
+
+- No text, no letters, no logo, no watermark anywhere: the title is added later.
+- Leave the top third of the picture dark and uncluttered for the title lettering.
+- The scene: seen from behind and slightly above, the hero Aldren (dark red split cloak with a faded gold emblem, bronze-trimmed plate, forked brass staff in his right hand, round guard on his left arm) stands at the top of a broad stair that descends into a vast dark pit. The amber Soulstone crystal in its broken bronze ring floats at his shoulder and is the brightest light in the picture.
+- Far below, at the bottom of the stair, a faint dull red glow pulses, and the stonework near it is beginning to look like ribs and veins. Do not show a creature or a face.
+- On the wall beside the stair: the broken stone seal of a vanished order, a great cracked disc with an ember emblem.
+- Mood: lonely, resolute, ominous. Cool slate stone, warm amber from the crystal, a red heartbeat glow from below.
+
+Style: late-era 2D arcade pixel art, crisp pixel clusters, deep shadows.
